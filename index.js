@@ -35,6 +35,8 @@ function showConfetti() {
     confetti.render();
     setTimeout(() => {
       confetti.clear();
-    }, 5000);
+    }, 50000);
+  const heartscontainer =
+  
   }
   
