@@ -1,4 +1,28 @@
-function startQuestions() {
+ 
+// Function to show confetti
+function showConfetti() {
+    const confettiSettings = {
+      target: 'confetti-canvas',
+      respawn: true,
+      colors: ['#ff0000', '#00ff00', '#0000ff'], 
+    };
+  
+    const confetti = new ConfettiGenerator(confettiSettings);
+    confetti.render();
+    setTimeout(() => {
+      confetti.clear();
+    }, 50000);
+  
+}
+     // Some browsers block autoplay — this fixes it
+    document.addEventListener('click', () => {
+      const music = document.getElementById('bg-music');
+      if (music.paused) {
+        music.play();
+      }
+    });
+  
+    function startQuestions() {
     document.getElementById("questions").style.display = "block";
   }
   
@@ -22,20 +46,4 @@ function startQuestions() {
     showConfetti()
 
 }
-  
-// Function to show confetti
-function showConfetti() {
-    const confettiSettings = {
-      target: 'confetti-canvas',
-      respawn: true,
-      colors: ['#ff0000', '#00ff00', '#0000ff'], 
-    };
-  
-    const confetti = new ConfettiGenerator(confettiSettings);
-    confetti.render();
-    setTimeout(() => {
-      confetti.clear();
-    }, 50000);
-  
-  }
-  
+ 
